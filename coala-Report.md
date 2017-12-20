@@ -39,3 +39,49 @@ Problems not fixed: InvalidLinkBear, PycodestyleBear, LinelengthBear, RSTcheckBe
 Problems fixed: FilenameBear, YAMLLintBear, MarkdownBear
 
 From this it is clear that actual code is difficult to fix.
+
+# Manual lint removal results
+
+<link to the latest Travis build>
+
+<diff link for the manual changes you made>
+
+Status: Red
+
+## File types
+
+Which file types did you succeed to lint (clean)?
+
+.py and .m files
+
+Which file types still have errors?
+
+None
+
+Which bears still report errors?
+
+InvalidLinkBear
+
+## Analysis
+
+Problems were broken links, which I have no control over.
+
+## Error log
+
+discord/voice_client.py
+
+|496| ············player·=·await·voice.create_ytdl_player('https://www.youtube.com/watch?v=d62TYemN6MQ')
+
+|   | [NORMAL] InvalidLinkBear:
+
+|   | Broken link - unable to connect to https://www.youtube.com/watch?v=d62TYemN6MQ (HTTP Error: 404)
+
+
+
+discord/http.py
+
+|49| ····BASE·=·'https://discordapp.com/api/v6'
+
+|  | [NORMAL] InvalidLinkBear:
+
+|  | Broken link - unable to connect to https://discordapp.com/api/v6 (HTTP Error: 404)
