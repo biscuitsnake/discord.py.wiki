@@ -44,7 +44,7 @@ From this it is clear that actual code is difficult to fix.
 
 # Manual lint removal results
 
-https://travis-ci.org/biscuitsnake/discord.py/builds/319327214
+https://travis-ci.org/biscuitsnake/discord.py/builds/319345672
 
 https://github.com/biscuitsnake/discord.py/tree/coala-ci-v2
 
