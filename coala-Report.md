@@ -42,9 +42,9 @@ From this it is clear that actual code is difficult to fix.
 
 # Manual lint removal results
 
-<link to the latest Travis build>
+https://travis-ci.org/biscuitsnake/discord.py/builds/319327214
 
-<diff link for the manual changes you made>
+https://github.com/biscuitsnake/discord.py/tree/coala-ci-v2
 
 Status: Red
 
