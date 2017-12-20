@@ -29,10 +29,12 @@ http://dumptext.com/NYDqsfUm
 ## Auto-Fixes
 
 https://clbin.com/AHpep
+
 https://clbin.com/4J8on
 
-https://github.com/biscuitsnake/discord.py/blob/coala-ci-patches/AHpep
-https://github.com/biscuitsnake/discord.py/blob/coala-ci-patches/4J8on
+https://github.com/biscuitsnake/discord.py/blob/coala-ci-patches/with-whitespace.diff
+
+https://github.com/biscuitsnake/discord.py/blob/coala-ci-patches/sans-whitespace.diff
 
 Problems not fixed: InvalidLinkBear, PycodestyleBear, LinelengthBear, RSTcheckBear and reSTLintBear
 
@@ -68,20 +70,21 @@ Problems were broken links, which I have no control over.
 
 ## Error log
 
-discord/voice_client.py
+    discord/voice_client.py
 
-|496| ············player·=·await·voice.create_ytdl_player('https://www.youtube.com/watch?v=d62TYemN6MQ')
+    |496| ············player·=·await·voice.create_ytdl_player('https://www.youtube.com/watch?v=d62TYemN6MQ')
 
-|   | [NORMAL] InvalidLinkBear:
+    |   | [NORMAL] InvalidLinkBear:
 
-|   | Broken link - unable to connect to https://www.youtube.com/watch?v=d62TYemN6MQ (HTTP Error: 404)
+    |   | Broken link - unable to connect to https://www.youtube.com/watch?v=d62TYemN6MQ (HTTP Error: 404)
 
 
 
-discord/http.py
 
-|49| ····BASE·=·'https://discordapp.com/api/v6'
+    discord/http.py
 
-|  | [NORMAL] InvalidLinkBear:
+    |49| ····BASE·=·'https://discordapp.com/api/v6'
 
-|  | Broken link - unable to connect to https://discordapp.com/api/v6 (HTTP Error: 404)
+    |  | [NORMAL] InvalidLinkBear:
+
+    |  | Broken link - unable to connect to https://discordapp.com/api/v6 (HTTP Error: 404)
