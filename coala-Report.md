@@ -44,11 +44,11 @@ From this it is clear that actual code is difficult to fix.
 
 # Manual lint removal results
 
-https://travis-ci.org/biscuitsnake/discord.py/builds/319345672
+https://travis-ci.org/biscuitsnake/discord.py/builds/319630273
 
 https://github.com/biscuitsnake/discord.py/tree/coala-ci-v2
 
-Status: Red
+Status: Green
 
 ## File types
 
@@ -62,29 +62,4 @@ None
 
 Which bears still report errors?
 
-InvalidLinkBear
-
-## Analysis
-
-Problems were broken links, which I have no control over.
-
-## Error log
-
-    discord/voice_client.py
-
-    |496| ············player·=·await·voice.create_ytdl_player('https://www.youtube.com/watch?v=d62TYemN6MQ')
-
-    |   | [NORMAL] InvalidLinkBear:
-
-    |   | Broken link - unable to connect to https://www.youtube.com/watch?v=d62TYemN6MQ (HTTP Error: 404)
-
-
-
-
-    discord/http.py
-
-    |49| ····BASE·=·'https://discordapp.com/api/v6'
-
-    |  | [NORMAL] InvalidLinkBear:
-
-    |  | Broken link - unable to connect to https://discordapp.com/api/v6 (HTTP Error: 404)
+None
